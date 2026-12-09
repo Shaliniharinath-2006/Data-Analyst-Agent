@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Data Analyst",
+  "description": "Interactive AI-powered data analysis platform for uploading CSV and Excel datasets, asking plain-English questions, and exploring verified statistics, correlations, trends, outliers, and charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
