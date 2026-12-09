@@ -227,20 +227,3 @@ NODE_ENV=production npm start
 
 **Security:** Never commit your actual `.env` file or API keys to GitHub. Use `.env.example` to document required configuration variables.
 
-## Current Limitations
-
-- Uploaded datasets are held in server-side memory and are not permanently persisted.
-- Dataset sessions can be lost when the server restarts.
-- The application currently operates without a persistent database.
-- Large datasets are subject to application upload limits.
-
-## Future Enhancements
-
-- Persistent dataset storage using PostgreSQL.
-- Advanced data processing for larger datasets.
-- User authentication and personalized workspaces.
-- Exportable analytical reports in PDF and Excel formats.
-- Advanced forecasting and predictive analytics.
-- Multi-dataset analysis and comparison.
-- Cloud deployment with scalable infrastructure.
-
